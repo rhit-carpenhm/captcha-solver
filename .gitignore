@@ -1,0 +1,6 @@
+*.hdf5
+*.keras
+__pycache__/
+*.dat
+extracted_letter_images/
+generated_captcha_images/
